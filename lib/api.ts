@@ -52,19 +52,13 @@ export interface BlogPost {
 }
 
 
-const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || 'http://localhost:3000';
-
+import fs from 'fs';
+import path from 'path';
 
 async function fetchAppData() {
-  const res = await fetch(`${BASE_URL}/data/app-data.json`, { 
-    cache: 'no-store' 
-  });
-  
-  if (!res.ok) {
-    throw new Error('Failed to fetch app data');
-  }
-  
-  return res.json();
+  const filePath = path.join(process.cwd(), 'public', 'data', 'app-data.json');
+  const fileContents = fs.readFileSync(filePath, 'utf8');
+  return JSON.parse(fileContents);
 }
 
 export async function getProducts(): Promise<Product[]> {
