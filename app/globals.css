@@ -1,26 +1,225 @@
 @import "tailwindcss";
+@import "tw-animate-css";
 
+
+/* Blusho Color Variables */
 :root {
+  --primary: #5d6145;
+  --primary-dark: #4a4d38;
+  --dark: #111111;
+  --gray: #4b4b4b;
+  --gray-light: #75766e;
+  --gray-lighter: #aaaaaa;
+  --gray-bg: #f2f3f0;
+  --border-color: #d3d1d1;
+  
+  /* shadcn theme variables */
+  --radius: 15px;
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #000000;
+  --card: #ffffff;
+  --card-foreground: #000000;
+  --popover: #ffffff;
+  --popover-foreground: #000000;
+  --primary-foreground: #ffffff;
+  --secondary: #f2f3f0;
+  --secondary-foreground: #000000;
+  --muted: #f2f3f0;
+  --muted-foreground: #4b4b4b;
+  --accent: #6b704f;
+  --accent-foreground: #ffffff;
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: #d3d1d1;
+  --input: #d3d1d1;
+  --ring: #6b704f;
 }
 
 @theme inline {
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-dark: var(--dark);
+  --color-gray: var(--gray);
+  --color-gray-light: var(--gray-light);
+  --color-gray-lighter: var(--gray-lighter);
+  --color-gray-bg: var(--gray-bg);
+  --color-border-color: var(--border-color);
+  
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Typography  */
+@utility heading-xl {
+  font-family: 'League Spartan', sans-serif;
+  font-size: clamp(32px, 5vw, 68px);
+  font-weight: 500;
+  line-height: 1.2;
+  text-transform: capitalize;
+}
+
+@utility heading-lg {
+  font-family: 'League Spartan', sans-serif;
+  font-size: clamp(24px, 3.5vw, 36px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+@utility heading-md {
+  font-family: 'League Spartan', sans-serif;
+  font-size: clamp(18px, 2.5vw, 26px);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: 0.5px;
+  text-transform: capitalize;
+}
+
+@utility heading-sm {
+  font-family: 'League Spartan', sans-serif;
+  font-size: clamp(16px, 2vw, 20px);
+  font-weight: 400;
+  text-transform: capitalize;
+}
+
+@utility text-body {
+  font-family: 'League Spartan', sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+@utility text-small {
+  font-family: 'League Spartan', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+@utility text-label {
+  font-family: 'League Spartan', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: var(--gray-light);
+}
+
+@utility text-price {
+  font-family: 'League Spartan', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: var(--dark);
+}
+
+/* Scrolling Animation */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@utility animate-scroll {
+  animation: scroll 30s linear infinite;
+}
+
+@utility animate-scroll-fast {
+  animation: scroll 15s linear infinite;
+}
+
+/* Fade In Animation */
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@utility animate-fade-in {
+  animation: fade-in 0.5s ease-out;
+}
+
+/* Slide In Animations */
+@keyframes slide-in-right {
+  0% {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slide-in-left {
+  0% {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@utility animate-slide-in-right {
+  animation: slide-in-right 0.5s ease-out;
+}
+
+@utility animate-slide-in-left {
+  animation: slide-in-left 0.5s ease-out;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'League Spartan', sans-serif;
+  }
+  
+  .btn-primary {
+    background-color: var(--primary);
+    color: white;
+    padding: 14px 32px;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 0;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-primary:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(93, 97, 69, 0.3);
+  }
 }

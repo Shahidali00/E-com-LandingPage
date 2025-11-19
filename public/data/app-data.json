@@ -1,0 +1,229 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Moisturizer Summer Skin",
+      "category": "body_lotion",
+      "price": 44.00,
+      "originalPrice": 54.00,
+      "rating": 5.00,
+      "reviewCount": 1,
+      "image": "/images/product-1.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Dry Skin Moisturizer Lotion",
+      "category": "body_lotion",
+      "price": 44.00,
+      "originalPrice": 24.00,
+      "rating": 5.00,
+      "reviewCount": 1,
+      "image": "/images/product-2.jpg"
+    },
+    {
+      "id": "3",
+      "name": "100% Body Care",
+      "category": "body_lotion",
+      "price": 11.00,
+      "rating": 5.00,
+      "reviewCount": 1,
+      "image": "/images/product-3.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Women Beauty Glow",
+      "category": "body_lotion",
+      "price": 28.00,
+      "rating": 5.00,
+      "reviewCount": 1,
+      "image": "/images/product-4.jpg"
+    },
+    {
+      "id": "5",
+      "name": "AntiDan Drof Shampo",
+      "category": "body_lotion",
+      "price": 13.00,
+      "rating": 2.00,
+      "reviewCount": 1,
+      "image": "/images/product-5.jpg"
+    },
+    {
+      "id": "6",
+      "name": "Body Moisturizer Cream",
+      "category": "beauty_glow",
+      "price": 12.00,
+      "rating": 2.00,
+      "reviewCount": 1,
+      "image": "/images/product-6.jpg"
+    },
+    {
+      "id": "7",
+      "name": "Body Vitamin D For Health",
+      "category": "cosmetics",
+      "price": 8.00,
+      "originalPrice": 18.00,
+      "rating": 2.00,
+      "reviewCount": 1,
+      "image": "/images/product-7.jpg"
+    },
+    {
+      "id": "8",
+      "name": "AntiDan Drof Shampo",
+      "category": "body_lotion",
+      "price": 13.00,
+      "rating": 2.00,
+      "reviewCount": 1,
+      "image": "/images/product-8.jpg"
+    },
+    {
+      "id": "9",
+      "name": "Body Moisturizer Cream",
+      "category": "beauty_glow",
+      "price": 12.00,
+      "rating": 2.00,
+      "reviewCount": 1,
+      "image": "/images/product-9.jpg"
+    },
+    {
+      "id": "10",
+      "name": "Body Vitamin D For Health",
+      "category": "cosmetics",
+      "price": 8.00,
+      "originalPrice": 18.00,
+      "rating": 2.00,
+      "reviewCount": 1,
+      "image": "/images/product-10.jpg"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Beauty Glow",
+      "slug": "beauty_glow",
+      "productCount": 1,
+      "image": "/images/category-beauty-glow.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Body Lotion",
+      "slug": "body_lotion",
+      "productCount": 14,
+      "image": "/images/category-body-lotion.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Cosmetics",
+      "slug": "cosmetics",
+      "productCount": 7,
+      "image": "/images/category-cosmetics.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Fash Wash",
+      "slug": "face_wash",
+      "productCount": 6,
+      "image": "/images/category-face-wash.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Hair Style",
+      "slug": "hair_style",
+      "productCount": 1,
+      "image": "/images/category-hair-style.jpg"
+    }
+  ],
+  "sale": {
+    "discount": 50,
+    "endDate": "2026-12-31T23:59:59.000Z",
+    "products": [
+      {
+        "id": "5",
+        "name": "Body Moisturizer Cream",
+        "category": "beauty_glow",
+        "price": 12.00,
+        "rating": 2.00,
+        "reviewCount": 1,
+        "image": "/images/product-5.jpg"
+      },
+      {
+        "id": "6",
+        "name": "Hair Damage Recover Oil",
+        "category": "cosmetics",
+        "price": 29.00,
+        "rating": 2.00,
+        "reviewCount": 1,
+        "image": "/images/product-6.jpg"
+      },
+      {
+        "id": "7",
+        "name": "Neck Eye Resin Facial Massage",
+        "category": "body_lotion",
+        "price": 8.00,
+        "originalPrice": 18.00,
+        "rating": 2.00,
+        "reviewCount": 1,
+        "image": "/images/product-7.jpg"
+      },
+      {
+        "id": "8",
+        "name": "Body Vitamin D For Health",
+        "category": "cosmetics",
+        "price": 13.00,
+        "originalPrice": 18.00,
+        "rating": 2.00,
+        "reviewCount": 1,
+        "image": "/images/product-8.jpg"
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "id": "1",
+      "rating": 5,
+      "quote": "Great Quality Products With GoodPackaging Unknown Printer Took A Galley Of Type And Scrambled It Make Pecimive Centuries",
+      "author": {
+        "name": "Mark Steven",
+        "role": "Sr.Designer",
+        "image": "/images/testimonial-author.jpg"
+      },
+      "image": "/images/testimonial-main.jpg"
+    },
+    {
+      "id": "2",
+      "rating": 5,
+      "quote": "Great Quality Products With GoodPackaging Unknown Printer Took A Galley Of Type And Scrambled It Make Pecimive Centuries",
+      "author": {
+        "name": "Leslie Alexander",
+        "role": "Senior Artist",
+        "image": "https://i.pravatar.cc/150?u=leslie-alexander"
+      },
+      "image": "/images/testimonial-main.jpg"
+    }
+  ],
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Time To First Byte: Beyond Server Response Time",
+      "category": "beauty_glow",
+      "date": "2025-03-24",
+      "commentCount": 2,
+      "image": "/images/blog-1.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Time To First Byte: Beyond Server Response Time",
+      "category": "cosmetics",
+      "date": "2025-03-24",
+      "commentCount": 2,
+      "image": "/images/blog-2.jpg"
+    },
+    {
+      "id": "3",
+      "title": "Time To First Byte: Beyond Server Response Time",
+      "category": "body_lotion",
+      "date": "2025-03-24",
+      "commentCount": 2,
+      "image": "/images/blog-3.jpg"
+    }
+  ]
+}
